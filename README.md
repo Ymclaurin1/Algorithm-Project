@@ -102,6 +102,13 @@ int main() {
          << " (visited " << bfsVisited << " books)\n";
     cout << "DFS: " << (foundDFS ? "found" : "not found")
          << " (visited " << dfsVisited << " books)\n";
+         
+// step4:position of BookID
+  int position = -1;
+for (int i = 0; i < (int)BookID.size(); i++) {
+    if (BookID[i] == target) { position = i; break; }
+}
+if (position != -1) cout << "Position in sorted list: " << position +1 << "\n";
 
     return 0;
 }
